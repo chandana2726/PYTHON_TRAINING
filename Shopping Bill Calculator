@@ -1,0 +1,8 @@
+prod1 = float(input("Enter price of product1:"))
+prod2 = float(input("Enter price of product2:"))
+total = prod1 + prod2
+print("Total:",total)
+high = max(prod1,prod2)
+low = min(prod1,prod2)
+print("Higher price:",high)
+print("Lower price:",low)
