@@ -1,4 +1,4 @@
 marks = float(input())
 total = float(input())
 percentage = (marks / total) * 100
-print(f"{percentage:.2f}")
+print(f"{percentage:.2f%}")
