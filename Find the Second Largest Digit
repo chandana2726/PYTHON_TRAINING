@@ -1,0 +1,15 @@
+num = abs(int(input()))
+maxx = secmax = -1
+if num == 0 :
+  print("-1")
+else:
+  while num > 0 :
+    digits = num % 10
+    if digits > maxx :
+      secmax = maxx
+      maxx = digits
+    elif digits < maxx and digits > secmax :
+      secmax = digits
+    num = num // 10
+  print(secmax)
+   
