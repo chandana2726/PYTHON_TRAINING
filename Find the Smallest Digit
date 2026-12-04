@@ -1,0 +1,12 @@
+num = abs(int(input()))
+if num==0:
+  print(0)
+else:
+  minn = 10
+  while num > 0 :
+    digits = num % 10
+    if digits < minn :
+       minn = digits
+    num =num // 10
+  print(minn)
+   
