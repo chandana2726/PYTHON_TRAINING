@@ -1,0 +1,13 @@
+deposit = float(input())
+if deposit > 500000:
+    rate = 8
+elif deposit >= 200000:
+    rate = 6
+elif deposit >= 50000:
+    rate = 4
+else:
+    rate = 2
+interest = deposit * rate / 100
+maturity = deposit + interest
+print(f"Annual Interest: Rs. {interest:.2f}")
+print(f"Maturity Amount: Rs. {maturity:.2f}")
