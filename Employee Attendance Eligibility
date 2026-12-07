@@ -1,0 +1,12 @@
+working = int(input())
+present = int(input())
+attendance= present / working * 100
+print(f"Attendance Percentage: {attendance:.2f}%")
+if attendance >= 95 and attendance <= 100 :
+  print("Excellent Attendance")
+elif attendance >= 85 and attendance < 95 :
+  print("Good Attendance")
+elif attendance >= 75 and attendance < 85 :
+  print("Eligible for Examination")
+else:
+  print("Not Eligible")
