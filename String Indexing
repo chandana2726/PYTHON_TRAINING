@@ -1,0 +1,6 @@
+s=input()
+count=0
+for c in s:
+  count+=1
+  num=count//2
+print(s[0],s[num],s[count-1])
