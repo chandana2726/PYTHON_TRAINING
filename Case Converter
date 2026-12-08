@@ -1,0 +1,7 @@
+s=input()
+c=s.upper()
+print(c)
+d=s.lower()
+print(d)
+g=s.title()
+print(g)
