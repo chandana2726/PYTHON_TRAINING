@@ -1,0 +1,11 @@
+s = input()
+vowels = 0
+consonants = 0
+for ch in s:
+    ascii_value = ord(ch)
+    if (ascii_value >= 65 and ascii_value <= 90) or (ascii_value >= 97 and ascii_value <= 122):
+        if ch.lower() in "aeiou":
+            vowels += 1
+        else:
+            consonants += 1
+print(vowels, consonants)
