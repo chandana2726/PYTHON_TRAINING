@@ -1,0 +1,16 @@
+n, m = map(int, input().split())
+if n > 0:
+    list1 = list(map(int, input().split()))
+else:
+    list1 = []
+if m > 0:
+    list2 = list(map(int, input().split()))
+else:
+    list2 = []
+result = []
+for i in list1:
+    result.append(i)
+for i in list2:
+    result.append(i)
+for i in result:
+    print(i, end=" ")
