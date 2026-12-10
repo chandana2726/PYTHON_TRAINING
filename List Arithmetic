@@ -1,0 +1,10 @@
+li = []
+li = list(map(int,input().split()))
+summ = 0
+product = 1
+for i in li :
+  summ += i
+  product *= i
+print(summ)
+print(product)
+  
